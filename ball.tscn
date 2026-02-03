@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dwcaglkt1llwl"]
+
+[ext_resource type="Texture2D" uid="uid://cp5wyumlk47n6" path="res://ball.png" id="1_41u45"]
+[ext_resource type="Script" uid="uid://dxi0g30w075k" path="res://move_controller.gd" id="2_ktgx5"]
+
+[node name="Ball" type="Node2D" unique_id=730095705]
+
+[node name="texture" type="Sprite2D" parent="." unique_id=359178490]
+scale = Vector2(2, 2)
+texture = ExtResource("1_41u45")
+
+[node name="move_controller" type="Node2D" parent="." unique_id=639480640]
+script = ExtResource("2_ktgx5")
